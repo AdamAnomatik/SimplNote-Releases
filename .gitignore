@@ -1,0 +1,5 @@
+﻿*.exe
+*.sha256
+artifacts/
+temp/
+*.log
