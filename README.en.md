@@ -1,5 +1,9 @@
 # SimplNote
 
+[![Latest Release](https://img.shields.io/github/v/release/AdamAnomatik/SimplNote-Releases?label=Latest%20Release)](https://github.com/AdamAnomatik/SimplNote-Releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/AdamAnomatik/SimplNote-Releases/total?label=Downloads)](https://github.com/AdamAnomatik/SimplNote-Releases/releases)
+[![Windows](https://img.shields.io/badge/Platform-Windows-0078D4)](https://github.com/AdamAnomatik/SimplNote-Releases/releases/latest)
+
 [Русский](README.md) · English
 
 <p align="center">
@@ -58,3 +62,7 @@ SimplNote is installed for the current user:
 ```text
 %LOCALAPPDATA%\Programs\SimplNote
 ```
+
+![Language](https://img.shields.io/badge/Language-C%23-512BD4?logo=csharp&logoColor=white)
+![Framework](https://img.shields.io/badge/Framework-.NET-512BD4?logo=dotnet&logoColor=white)
+![UI](https://img.shields.io/badge/UI-WPF-0078D4)
