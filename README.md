@@ -1,63 +1,63 @@
 # SimplNote
 
-[![Latest Release](https://img.shields.io/github/v/release/AdamAnomatik/SimplNote-Releases?label=Последняя%20версия)](https://github.com/AdamAnomatik/SimplNote-Releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/AdamAnomatik/SimplNote-Releases/total?label=Загрузки)](https://github.com/AdamAnomatik/SimplNote-Releases/releases)
-[![Windows](https://img.shields.io/badge/Платформа-Windows-0078D4)](https://github.com/AdamAnomatik/SimplNote-Releases/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/AdamAnomatik/SimplNote-Releases?label=Latest%20Release)](https://github.com/AdamAnomatik/SimplNote-Releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/AdamAnomatik/SimplNote-Releases/total?label=Downloads)](https://github.com/AdamAnomatik/SimplNote-Releases/releases)
+[![Windows](https://img.shields.io/badge/Platform-Windows-0078D4)](https://github.com/AdamAnomatik/SimplNote-Releases/releases/latest)
 
-Русский · [English](README.en.md)
+**English** · [Русский](README.ru.md)
 
 <p align="center">
   <img
-    src="simplnote-preview.png"
-    alt="SimplNote — дневные стикеры и быстрые записи для Windows"
+    src="simplnote-preview-en.png"
+    alt="SimplNote — daily stickers and quick notes for Windows"
     width="100%"
   >
 </p>
 
-SimplNote — минималистичное приложение для дневных стикеров, быстрых записей и локального хранения заметок в Windows.
+SimplNote is a minimalist Windows application for daily stickers, quick entries, and local note storage.
 
-## Возможности
+## Features
 
-- Стикеры с навигацией по датам.
-- Быстрое добавление записей в текущий день.
-- Отдельное компактное окно быстрой записи.
-- Выполнение и восстановление записей.
-- Поиск по всем сохранённым стикерам.
-- Настройка размера текста и плотности записей.
-- Выбор языка интерфейса: Системный, Русский или English.
-- Резервное копирование, импорт и экспорт данных.
-- Сохранение заметок и пользовательских настроек при обновлении приложения.
-- Полностью локальная работа без обязательной учётной записи.
+- Date-based stickers with navigation between days.
+- Quick entry creation for the current day.
+- A separate compact quick-entry window.
+- Complete and restore entries.
+- Search across all saved stickers.
+- Adjustable text size and entry density.
+- Interface language selection: System, Russian, or English.
+- Data backup, import, and export.
+- Notes and user settings are preserved when the application is updated.
+- Fully local operation with no account required.
 
-## Скачать
+## Download
 
-Последняя стабильная версия доступна в разделе Releases.
+The latest stable version is available in Releases.
 
-➡️ [Скачать последнюю версию SimplNote](https://github.com/AdamAnomatik/SimplNote-Releases/releases/latest)
+➡️ [Download the latest SimplNote version](https://github.com/AdamAnomatik/SimplNote-Releases/releases/latest)
 
-[Посмотреть все версии](https://github.com/AdamAnomatik/SimplNote-Releases/releases)
+[View all versions](https://github.com/AdamAnomatik/SimplNote-Releases/releases)
 
-### Что скачать
+### What to download
 
-- `SimplNote-x.y.z-win-x64-setup.exe` — установщик приложения.
-- `SimplNote-x.y.z-win-x64-setup.exe.sha256` — контрольная сумма SHA-256 для проверки установщика.
+- `SimplNote-x.y.z-win-x64-setup.exe` — application installer.
+- `SimplNote-x.y.z-win-x64-setup.exe.sha256` — SHA-256 checksum for installer verification.
 
-## Системные требования
+## System requirements
 
-- Windows 10 версии 1809 или новее.
+- Windows 10 version 1809 or later.
 - Windows 11.
-- 64-разрядная система.
+- 64-bit system.
 
-Установщик является автономным и не требует отдельной установки .NET.
+The installer is self-contained and does not require a separate .NET installation.
 
-## Установка
+## Installation
 
-1. Скачайте последний файл `SimplNote-x.y.z-win-x64-setup.exe`.
-2. Запустите установщик.
-3. Следуйте инструкциям мастера установки.
-4. После установки откройте SimplNote через меню «Пуск» или значок в системном трее.
+1. Download the latest `SimplNote-x.y.z-win-x64-setup.exe` file.
+2. Run the installer.
+3. Follow the setup wizard.
+4. After installation, open SimplNote from the Start menu or the system tray icon.
 
-SimplNote устанавливается для текущего пользователя:
+SimplNote is installed for the current user:
 
 ```text
 %LOCALAPPDATA%\Programs\SimplNote

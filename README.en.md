@@ -4,11 +4,11 @@
 [![Downloads](https://img.shields.io/github/downloads/AdamAnomatik/SimplNote-Releases/total?label=Downloads)](https://github.com/AdamAnomatik/SimplNote-Releases/releases)
 [![Windows](https://img.shields.io/badge/Platform-Windows-0078D4)](https://github.com/AdamAnomatik/SimplNote-Releases/releases/latest)
 
-[Русский](README.md) · English
+**English** · [Русский](README.ru.md)
 
 <p align="center">
   <img
-    src="simplnote-preview.png"
+    src="simplnote-preview-en.png"
     alt="SimplNote — daily stickers and quick notes for Windows"
     width="100%"
   >
