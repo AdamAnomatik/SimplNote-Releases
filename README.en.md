@@ -18,14 +18,14 @@ SimplNote is a minimalist Windows application for daily stickers, quick entries,
 
 ## Features
 
-- Date-based stickers with navigation between days.
-- Quick entry creation for the current day.
-- A separate compact quick-entry window.
-- Complete and restore entries.
-- Search across all saved stickers.
-- Adjustable text size and entry density.
+- Date-based **Quantum Capsule** stickers with day navigation and one-click collapse into a compact floating pill (`Dynamic Island` mode) showing your top open note.
+- Segmented daily progress bar and quick `+` entry button right in the capsule header.
+- Floating Quick Capture capsule with live smart-date chip preview as you type.
+- Complete and restore entries, drag-and-drop reorder, and jump across open dates.
+- Search across all saved stickers with instant date/status filters.
+- 12 accessible color presets, modern Dark/Light themes, adjustable text size, opacity, and entry density.
 - Interface language selection: System, Russian, or English.
-- Data backup, import, and export.
+- Atomic data backup, restore, JSON/TXT export, and import.
 - Notes and user settings are preserved when the application is updated.
 - Fully local operation with no account required.
 
