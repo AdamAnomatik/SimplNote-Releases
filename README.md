@@ -7,61 +7,55 @@
 **English** · [Русский](README.ru.md)
 
 <p align="center">
-  <img
-    src="simplnote-preview-en.png"
-    alt="SimplNote — daily stickers and quick notes for Windows"
-    width="100%"
-  >
+  <img src="simplnote-preview-en.png" alt="SimplNote — daily sticky notes and quick notes for Windows" width="100%">
 </p>
 
-SimplNote is a minimalist Windows application for daily stickers, quick entries, and local note storage.
+SimplNote is a simple, clutter-free app for daily sticky notes and quick reminders on Windows. Everything stays right on your desktop and is saved only on your computer.
 
 ## Features
 
-- Date-based **Quantum Capsule** stickers with day navigation and one-click collapse into a compact floating pill (`Dynamic Island` mode) showing your top open note.
-- Segmented daily progress bar and quick `+` entry button right in the capsule header.
-- Floating Quick Capture capsule with live smart-date chip preview as you type.
-- Complete and restore entries, drag-and-drop reorder, and jump across open dates.
-- Search across all saved stickers with instant date/status filters.
-- 12 accessible color presets, modern Dark/Light themes, adjustable text size, opacity, and entry density.
-- Interface language selection: System, Russian, or English.
-- Atomic data backup, restore, JSON/TXT export, and import.
-- Notes and user settings are preserved when the application is updated.
-- Fully local operation with no account required.
+- Daily sticky notes organized by date — easily flip through days or collapse a note into a tiny floating pill with your next task.
+- A visual progress bar for the day and a quick `+` button to jot down a thought in one click.
+- Quick capture window that understands dates as you type (like “tomorrow” or a specific day).
+- Check off finished items, bring them back anytime, drag notes into any order, and jump straight to days with open tasks.
+- Instant search across all saved notes with filters by date and status.
+- 12 pleasant color themes, light and dark modes, plus adjustable text size, transparency, and spacing.
+- Works in English or Russian, matching your Windows language automatically.
+- Built-in backup and restore, plus easy export and import of your notes.
+- Updates never erase your notes or settings.
+- Completely free and private — no account, no cloud, and no ads.
 
 ## Download
 
-The latest stable version is available in Releases.
+The latest version is available in Releases.
 
 ➡️ [Download the latest SimplNote version](https://github.com/AdamAnomatik/SimplNote-Releases/releases/latest)
 
-[View all versions](https://github.com/AdamAnomatik/SimplNote-Releases/releases)
+[View all versions](https://github.com/AdamAnomatik/SimplNote-Releases/releases) · [App website](https://adamanomatik.github.io/simplnote/)
 
 ### What to download
 
 - `SimplNote-x.y.z-win-x64-setup.exe` — application installer.
-- `SimplNote-x.y.z-win-x64-setup.exe.sha256` — SHA-256 checksum for installer verification.
+- `SimplNote-x.y.z-win-x64-setup.exe.sha256` — optional verification file for the installer.
 
 ## System requirements
 
-- Windows 10 version 1809 or later.
-- Windows 11.
-- 64-bit system.
-
-The installer is self-contained and does not require a separate .NET installation.
+- Windows 10 or Windows 11 (64-bit).
+- Everything needed is already included — nothing extra to download or install.
 
 ## Installation
 
 1. Download the latest `SimplNote-x.y.z-win-x64-setup.exe` file.
-2. Run the installer.
-3. Follow the setup wizard.
-4. After installation, open SimplNote from the Start menu or the system tray icon.
+2. Run the installer and follow a few quick steps.
+3. Open SimplNote from the Start menu or the system tray icon.
 
-SimplNote is installed for the current user:
+SimplNote installs for your user account only — no administrator password is needed. To update, just run the new installer over the old one; all your notes stay safe.
 
-```text
-%LOCALAPPDATA%\Programs\SimplNote
-```
+## Feedback
+
+Found a problem or have an idea?
+
+➡️ [Create an issue](https://github.com/AdamAnomatik/SimplNote-Releases/issues/new)
 
 ![Language](https://img.shields.io/badge/Language-C%23-512BD4?logo=csharp&logoColor=white)
 ![Framework](https://img.shields.io/badge/Framework-.NET-512BD4?logo=dotnet&logoColor=white)
