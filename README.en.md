@@ -36,7 +36,7 @@ The latest version is available in Releases.
 ### What to download
 
 - `SimplNote-x.y.z-win-x64-setup.exe` — application installer.
-- `SimplNote-x.y.z-win-x64-setup.exe.sha256` — optional verification file for the installer.
+- The release notes include the SHA-256 checksum for this file.
 
 ## System requirements
 
