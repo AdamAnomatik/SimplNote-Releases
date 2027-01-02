@@ -20,6 +20,6 @@ jobs:
     if: github.repository == 'AdamAnomatik/SimplNote-Releases'
     permissions:
       contents: write
-    uses: AdamAnomatik/AdamAnomatik.github.io/.github/workflows/emdi-one.yml@5aa22c70b41b8f7d0ecb556c4910aed3ef6e1d43
+    uses: AdamAnomatik/AdamAnomatik.github.io/.github/workflows/emdi-one.yml@ec01eb96bc8d0efb125b96c883430ce57c4d9cbb
     with:
       tag: ${{ inputs.tag || '' }}
